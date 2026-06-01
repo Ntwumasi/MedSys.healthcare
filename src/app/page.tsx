@@ -2,6 +2,7 @@ import Navigation from "@/components/Navigation";
 import Hero from "@/components/Hero";
 import SocialProof from "@/components/SocialProof";
 import ProductOverview from "@/components/ProductOverview";
+import LiveDemo from "@/components/LiveDemo";
 import AISection from "@/components/AISection";
 import Security from "@/components/Security";
 import PatientPortal from "@/components/PatientPortal";
@@ -21,6 +22,7 @@ export default function Home() {
         <Hero />
         <SocialProof />
         <ProductOverview />
+        <LiveDemo />
         <AISection />
         <Security />
         <PatientPortal />

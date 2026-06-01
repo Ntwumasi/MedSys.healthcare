@@ -6,6 +6,7 @@ import { Menu, X, Activity } from "lucide-react";
 
 const navLinks = [
   { name: "Features", href: "#features" },
+  { name: "Live Demo", href: "#live-demo" },
   { name: "Security", href: "#security" },
   { name: "Pricing", href: "#pricing" },
   { name: "About", href: "#about" },

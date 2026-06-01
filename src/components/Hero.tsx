@@ -3,9 +3,9 @@
 import { motion } from "framer-motion";
 import {
   FileText,
-  Bell,
   HeartPulse,
   AlertTriangle,
+  ArrowRight,
 } from "lucide-react";
 
 export default function Hero() {
@@ -37,18 +37,31 @@ export default function Hero() {
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-4">
               <a
+                href="https://demo.medsys.healthcare"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center justify-center gap-2 px-8 py-4 text-base font-semibold text-white bg-teal-600 rounded-full hover:bg-teal-700 transition-all shadow-lg shadow-teal-600/25 hover:shadow-teal-600/40 hover:-translate-y-0.5"
+              >
+                Try the Live Demo
+                <ArrowRight className="w-5 h-5 group-hover:translate-x-0.5 transition-transform" />
+              </a>
+              <a
                 href="#demo"
-                className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-white bg-teal-600 rounded-full hover:bg-teal-700 transition-all shadow-lg shadow-teal-600/25 hover:shadow-teal-600/40 hover:-translate-y-0.5"
+                className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-teal-700 border-2 border-teal-200 rounded-full hover:bg-teal-50 hover:border-teal-300 transition-all"
               >
                 Request a Demo
               </a>
-              <a
-                href="#features"
-                className="inline-flex items-center justify-center px-8 py-4 text-base font-semibold text-teal-700 border-2 border-teal-200 rounded-full hover:bg-teal-50 hover:border-teal-300 transition-all"
-              >
-                See it in Action
-              </a>
             </div>
+            <p className="mt-4 text-sm text-slate-500">
+              No sign-up required —{" "}
+              <a
+                href="#live-demo"
+                className="font-medium text-teal-600 hover:text-teal-700 underline underline-offset-2"
+              >
+                use the demo credentials below
+              </a>
+              .
+            </p>
           </motion.div>
 
           {/* Right: Dashboard mockup */}
